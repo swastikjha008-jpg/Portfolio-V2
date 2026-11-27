@@ -10,7 +10,7 @@ const MAX_VISIBLE_MS = 6000;
 const FADE_MS = 500;
 
 const words = [
-  `${site.name}'s Portfolio`,
+  "Swastik's Portfolio",
   "Loading selected work...",
   "Tuning the keyboard...",
   "Almost ready...",
