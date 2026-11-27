@@ -88,7 +88,6 @@ export function SiteLoader() {
       {active && <ModernLoader words={words} />}
       <div className="mt-2 text-center" aria-hidden>
         <p className="font-display text-xl font-bold tracking-tight">{site.name}</p>
-        <p className="mt-1 text-sm text-muted">{site.title}</p>
       </div>
     </div>
   );
